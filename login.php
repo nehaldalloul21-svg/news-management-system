@@ -26,4 +26,5 @@ echo "Wrong Data";
 <input type="password" name="password" placeholder="Password">
 <br><br>
 <button name="login">Login</button>
+<p>Don't have an account? <a href="register.php">Register here</a></p>
 </form>
